@@ -1,2 +1,4 @@
 # GeoFS-Airports-Buildings-SZX-Tower
-imporved the Shenzhen Bao'an Airport's tower model in GeoFS
+!!This addon based on GeoFS OSM Buildings addon!!
+本插件基于GeoFS OSM建筑插件
+# Addon's link: https://github.com/greenairways/GeoFS-OSM-Airport-Models
